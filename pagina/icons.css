@@ -1,0 +1,86 @@
+/* icons.css - Iconos para Banamex */
+
+/* Iconos como pseudo-elementos */
+.icon-lock::before,
+.icon-map::before,
+.icon-download::before,
+.icon-credit-card::before,
+.icon-savings::before,
+.icon-investment::before,
+.icon-loan::before,
+.icon-phone::before,
+.icon-chat::before,
+.icon-branch::before,
+.icon-shield::before,
+.icon-facebook::before,
+.icon-twitter::before,
+.icon-linkedin::before,
+.icon-youtube::before {
+    font-family: 'Material Icons';
+    font-weight: normal;
+    font-style: normal;
+    font-size: inherit;
+    display: inline-block;
+    line-height: 1;
+    text-transform: none;
+    letter-spacing: normal;
+    word-wrap: normal;
+    white-space: nowrap;
+    direction: ltr;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    -moz-osx-font-smoothing: grayscale;
+    font-feature-settings: 'liga';
+}
+
+/* Definición de cada icono */
+.icon-lock::before { content: "lock"; }
+.icon-map::before { content: "location_on"; }
+.icon-download::before { content: "download"; }
+.icon-credit-card::before { content: "credit_card"; }
+.icon-savings::before { content: "savings"; }
+.icon-investment::before { content: "trending_up"; }
+.icon-loan::before { content: "monetization_on"; }
+.icon-phone::before { content: "phone"; }
+.icon-chat::before { content: "chat"; }
+.icon-branch::before { content: "business"; }
+.icon-shield::before { content: "shield"; }
+.icon-facebook::before { content: "facebook"; }
+.icon-twitter::before { content: "twitter"; }
+.icon-linkedin::before { content: "linkedin"; }
+.icon-youtube::before { content: "youtube"; }
+
+/* Fallback para Material Icons */
+@font-face {
+    font-family: 'Material Icons';
+    font-style: normal;
+    font-weight: 400;
+    src: url(https://fonts.gstatic.com/s/materialicons/v142/flUhRq6tzZclQEJ-Vdg-IuiaDsNc.woff2) format('woff2');
+}
+
+/* Alternativa si no carga Material Icons */
+.material-icons {
+    font-family: 'Material Icons';
+    font-weight: normal;
+    font-style: normal;
+    font-size: 24px;
+    line-height: 1;
+    letter-spacing: normal;
+    text-transform: none;
+    display: inline-block;
+    white-space: nowrap;
+    word-wrap: normal;
+    direction: ltr;
+    font-feature-settings: 'liga';
+    font-weight: antialiased;
+}
+
+/* Iconos SVG fallback */
+.icon-svg {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    stroke-width: 0;
+    stroke: currentColor;
+    fill: currentColor;
+}

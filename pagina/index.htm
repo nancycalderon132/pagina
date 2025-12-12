@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <meta name="theme-color" content="#00205B">
+    <title>Banco Nacional de México | Banamex</title>
+    
+    <!-- Conexión a CSS -->
+    <link rel="stylesheet" href="diseño.css">
+    <link rel="stylesheet" href="icons.css">
+    
+    <!-- Fuentes de Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+<body class="banamex-body">
+    <!-- Skip link para accesibilidad -->
+    <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+    
+    <!-- Header responsivo -->
+    <header class="main-header" role="banner">
+        <div class="header-container">
+            <!-- Logo -->
+            <div class="logo-container">
+                <a href="/" aria-label="Banamex - Inicio">
+                    <img src="images/banamex-logo.svg" alt="Banamex" class="logo" width="150" height="40">
+                </a>
+            </div>
+            
+            <!-- Navegación móvil -->
+            <button class="mobile-menu-toggle" 
+                    aria-label="Menú principal" 
+                    aria-expanded="false" 
+                    aria-controls="main-navigation">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+            
+            <!-- Accesos rápidos móviles -->
+            <div class="mobile-quick-access">
+                <a href="#online-banking" class="btn btn-primary btn-small">
+                    <span class="icon-lock"></span>
+                    Banca en Línea
+                </a>
+            </div>
+            
+            <!-- Navegación principal -->
+            <nav id="main-navigation" class="main-navigation" role="navigation" aria-label="Principal">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#personas">Personas</a></li>
+                    <li class="nav-item"><a href="#empresas">Empresas</a></li>
+                    <li class="nav-item"><a href="#negocios">Negocios</a></li>
+                    <li class="nav-item"><a href="#tarjetas">Tarjetas</a></li>
+                    <li class="nav-item"><a href="#inversiones">Inversiones</a></li>
+                    <li class="nav-item"><a href="#ayuda">Ayuda</a></li>
+                </ul>
+                
+                <!-- Accesos rápidos desktop -->
+                <div class="desktop-quick-access">
+                    <a href="#sucursales" class="btn btn-outline">
+                        <span class="icon-map"></span>
+                        Sucursales
+                    </a>
+                    <a href="#online-banking" class="btn btn-primary">
+                        <span class="icon-lock"></span>
+                        Banca en Línea
+                    </a>
+                </div>
+            </nav>
+        </div>
+        
+        <!-- Banner de seguridad -->
+        <div class="security-banner" role="alert">
+            <div class="security-container">
+                <span class="icon-shield"></span>
+                <p>Tu seguridad es nuestra prioridad. Conoce nuestras <a href="#medidas-seguridad">medidas de seguridad</a></p>
+                <button class="close-security" aria-label="Cerrar aviso de seguridad">×</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenido principal -->
+    <main id="main-content" class="main-content" role="main">
+        <!-- Hero Section Responsive -->
+        <section class="hero-section" aria-label="Promociones principales">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Tu banco, donde tú estés</h1>
+                    <p class="hero-description">Accede a todos nuestros servicios desde cualquier dispositivo</p>
+                    <div class="hero-actions">
+                        <a href="#abrir-cuenta" class="btn btn-large btn-primary">
+                            Abrir cuenta digital
+                        </a>
+                        <a href="#app-movil" class="btn btn-large btn-outline">
+                            <span class="icon-download"></span>
+                            Descargar App
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="images/hero-mobile.jpg" 
+                         srcset="images/hero-mobile.jpg 375w, 
+                                 images/hero-tablet.jpg 768w, 
+                                 images/hero-desktop.jpg 1200w"
+                         sizes="(max-width: 768px) 100vw, 50vw"
+                         alt="App Banamex en dispositivos móviles"
+                         loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <!-- Productos destacados -->
+        <section class="featured-products" aria-label="Productos destacados">
+            <div class="section-container">
+                <h2 class="section-title">Productos para ti</h2>
+                <div class="products-grid">
+                    <article class="product-card">
+                        <div class="product-icon">
+                            <span class="icon-credit-card"></span>
+                        </div>
+                        <h3 class="product-title">Tarjetas de Crédito</h3>
+                        <p class="product-description">Encuentra la tarjeta que se adapta a tu estilo de vida</p>
+                        <a href="#tarjetas-credito" class="btn-product-link">Conoce más</a>
+                    </article>
+                    
+                    <article class="product-card">
+                        <div class="product-icon">
+                            <span class="icon-savings"></span>
+                        </div>
+                        <h3 class="product-title">Cuentas de Ahorro</h3>
+                        <p class="product-description">Empieza a hacer crecer tu dinero</p>
+                        <a href="#cuentas-ahorro" class="btn-product-link">Conoce más</a>
+                    </article>
+                    
+                    <article class="product-card">
+                        <div class="product-icon">
+                            <span class="icon-investment"></span>
+                        </div>
+                        <h3 class="product-title">Inversiones</h3>
+                        <p class="product-description">Haz rendir tu dinero con expertos</p>
+                        <a href="#inversiones" class="btn-product-link">Conoce más</a>
+                    </article>
+                    
+                    <article class="product-card">
+                        <div class="product-icon">
+                            <span class="icon-loan"></span>
+                        </div>
+                        <h3 class="product-title">Préstamos</h3>
+                        <p class="product-description">Logra tus metas con nuestros créditos</p>
+                        <a href="#prestamos" class="btn-product-link">Conoce más</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Calculadora interactiva -->
+        <section class="calculator-section" aria-label="Calculadora financiera">
+            <div class="section-container">
+                <h2 class="section-title">Calcula tu crédito</h2>
+                <div class="calculator-container">
+                    <form class="calculator-form" id="loan-calculator">
+                        <div class="form-group">
+                            <label for="loan-amount">Monto del crédito</label>
+                            <div class="input-with-slider">
+                                <input type="range" id="loan-amount" min="10000" max="500000" step="10000" value="100000">
+                                <span class="amount-display">$<span id="amount-value">100,000</span> MXN</span>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="loan-term">Plazo</label>
+                            <select id="loan-term" class="form-select">
+                                <option value="12">12 meses</option>
+                                <option value="24">24 meses</option>
+                                <option value="36">36 meses</option>
+                                <option value="48">48 meses</option>
+                            </select>
+                        </div>
+                        
+                        <div class="calculator-result">
+                            <h3>Pago mensual estimado</h3>
+                            <p class="monthly-payment" id="monthly-payment">$2,850 MXN</p>
+                            <button type="button" class="btn btn-primary" id="calculate-btn">Solicitar crédito</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Información de contacto responsive -->
+        <section class="contact-section" aria-label="Información de contacto">
+            <div class="section-container">
+                <h2 class="section-title">¿Necesitas ayuda?</h2>
+                <div class="contact-grid">
+                    <div class="contact-method">
+                        <span class="icon-phone"></span>
+                        <h3>Teléfono</h3>
+                        <p><a href="tel:5552262639">55 5226 2639</a></p>
+                        <p class="contact-hours">24/7</p>
+                    </div>
+                    
+                    <div class="contact-method">
+                        <span class="icon-chat"></span>
+                        <h3>Chat en línea</h3>
+                        <p>Atención inmediata</p>
+                        <button class="btn btn-outline" id="chat-btn">Iniciar chat</button>
+                    </div>
+                    
+                    <div class="contact-method">
+                        <span class="icon-branch"></span>
+                        <h3>Sucursales</h3>
+                        <p>Encuentra tu sucursal más cercana</p>
+                        <a href="#sucursales" class="btn btn-outline">Buscar sucursal</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer responsivo -->
+    <footer class="main-footer" role="contentinfo">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3 class="footer-title">Banamex</h3>
+                    <ul class="footer-links">
+                        <li><a href="#acerca">Acerca de Banamex</a></li>
+                        <li><a href="#sostenibilidad">Sostenibilidad</a></li>
+                        <li><a href="#noticias">Noticias</a></li>
+                        <li><a href="#trabaja">Trabaja con nosotros</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Seguridad</h3>
+                    <ul class="footer-links">
+                        <li><a href="#seguridad">Medidas de seguridad</a></li>
+                        <li><a href="#fraude">Prevención de fraude</a></li>
+                        <li><a href="#privacidad">Aviso de privacidad</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Síguenos</h3>
+                    <div class="social-links">
+                        <a href="#facebook" aria-label="Facebook">
+                            <span class="icon-facebook"></span>
+                        </a>
+                        <a href="#twitter" aria-label="Twitter">
+                            <span class="icon-twitter"></span>
+                        </a>
+                        <a href="#linkedin" aria-label="LinkedIn">
+                            <span class="icon-linkedin"></span>
+                        </a>
+                        <a href="#youtube" aria-label="YouTube">
+                            <span class="icon-youtube"></span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">© 2025 Banco Nacional de México, S.A., miembro de Grupo Financiero Banamex.</p>
+                <p class="legal-text">El uso de este sitio está sujeto a nuestros <a href="#terminos">Términos y Condiciones</a>.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Conexión a JavaScript -->
+    <script src="js/banamex-responsive.js"></script>
+</body>
+</html>
